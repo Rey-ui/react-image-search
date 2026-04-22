@@ -1,0 +1,15 @@
+.loadMore {
+  padding: 14px 24px;
+  border-radius: 10px;
+  font-size: 18px;
+  transition: all 250ms;
+  color: azure;
+  background-color: rgb(52, 52, 243);
+  text-align: center;
+  display: block;
+  margin: 20px auto;
+  transition: all 250ms;
+}
+.loadMore:hover {
+  background-color: rgb(40, 40, 194);
+}

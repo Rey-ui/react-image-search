@@ -1,0 +1,30 @@
+.header {
+  padding: 40px;
+  background-color: rgb(52, 52, 243);
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+.headerForm {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+.formInput {
+  padding: 16px 24px;
+  border-radius: 10px;
+  font-size: 16px;
+  min-width: 400px;
+  width: 100%;
+}
+.formBtn {
+  padding: 14px 24px;
+  border-radius: 10px;
+  font-size: 18px;
+  transition: all 250ms;
+}
+.formBtn:hover {
+  background-color: rgb(164, 193, 219);
+}
